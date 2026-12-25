@@ -1,0 +1,26 @@
+:root {
+  /* Paleta Oficial LivesFans */
+  --lf-primary: #8B5CF6;
+  --lf-primary-dark: #6D28D9;
+  --lf-primary-secondary: #A78BFA;
+  --lf-primary-light: #EDE9FE;
+
+  --lf-bg-main: #FFFFFF;
+  --lf-bg-secondary: #F8F7FC;
+  --lf-text-main: #171421;
+  --lf-text-secondary: #777386;
+  --lf-border: #EAE7F1;
+
+  /* Estados Semânticos */
+  --lf-success: #10B981;
+  --lf-warning: #F59E0B;
+  --lf-danger: #EF4444;
+
+  /* Raios & Sombras */
+  --lf-radius-sm: 0.5rem;
+  --lf-radius-md: 0.75rem;
+  --lf-radius-lg: 1rem;
+  --lf-radius-xl: 1.25rem;
+  --lf-shadow-card: 0 4px 20px -4px rgba(23, 20, 33, 0.06);
+  --lf-shadow-card-hover: 0 14px 32px -8px rgba(109, 40, 217, 0.16);
+}
